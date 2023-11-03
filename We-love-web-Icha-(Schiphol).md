@@ -25,7 +25,7 @@ Er zijn veel manieren om Toegankelijkheid te verbeteren.  Vaak kan dat al als je
 * Zorg voor een goede kleurcontrast 
 
 Gebruikers test:
-Samen met mensen met een beperking testen. Dan kom ergens achter waar je zelf niet achter zou kunnen komen 
+Als je samen met mensen met een beperking testen. Dan kom je ergens achter waar je zelf niet achter zou kunnen komen. 
 
 Je sluit niemand buiten door het toegankelijk te maken voor iedereen.
 

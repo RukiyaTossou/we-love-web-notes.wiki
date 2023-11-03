@@ -32,4 +32,4 @@ Je sluit niemand buiten door het toegankelijk te maken voor iedereen.
 Vrouw praat over Service bij Schiphol, ze was doof en werd niet goed geholpen.Ze kom alleen lraten tegen een paar terwijl ze doof is. Dan wordt ze verwijst naart de website maar ze had geen Engelse versie.
 
 
-Als je gaat nadenken over hoe je een website oegankelijk maakt voor mensennmet een beperking, maak je het gelijk beter voor mensen zonder beperking
+Als je gaat nadenken over hoe je een website oegankelijk maakt voor mensen met een beperking, maak je het gelijk beter voor mensen zonder beperking. De Toegankelijkheid van een website kan altijd verbeterd en veranderd worden 

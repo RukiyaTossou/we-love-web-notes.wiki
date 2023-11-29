@@ -23,7 +23,8 @@ Daarnaast ben ik met alle groepen van de OBA bij elkaar gaan zitten en heb ik bi
 3. **Zelf ontwikkeling buiten school om**
 
 4. **Bekijken wat andere studenten doen**
-Ik heb ondertussen wel kunnen zien wat andere mensen doen, maar dat komt vooral omdat er elke week een paar mensen presenteren. Individueel kijk vaker bij de mensen die OBA als opdrachtgever hebben. Buiten de OBA groep heb ik alleen Tessa's werk bekeken. 
+Ik heb ondertussen wel kunnen zien wat andere mensen doen, maar dat komt vooral omdat er elke week een paar mensen presenteren. 
+Individueel kijk vaker bij de mensen die OBA als opdrachtgever hebben. Buiten de OBA groep heb ik alleen Tessa's werk bekeken. 
 
 Je neemt de feedback die je hebt gehad tijdens het assessment serieus en neemt deze mee
 In de laatste week van deze sprint, laat je zien hoe je de feedback hebt toegepast

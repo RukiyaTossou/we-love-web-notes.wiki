@@ -12,7 +12,7 @@ Dit is de feedback:
 * zorg dat je werkt aan je documentatie:
 * probeer jezelf door te ontwikkelen buiten school om:
 * ga ook eens bij andere studenten kijken wat ze aan het doen en maken zijn dan kan je daar van leren en het is gewoon leuk!:
-* de volgende keer een snapshot inleveren van portflow!
+
 
 1. **Meer feedback delen**: In de laatste week van de sprint heb ik wel een paar keer feedback gegeven  binnen de squad. Dit waren meer opmerkingen onderling door even te kijken naar het werk van iemand anders. Af en toe geeft iemand een presentatie van hun eigen werk, waarop je feedback kan geven. Dat heb ik een aantal keer gedaan.
 Daarnaast ben ik met alle groepen van de OBA bij elkaar gaan zitten en heb ik bij elke groep de living styleguides bekeken en issues gegeven. Dit waren er best veel. Het is nu makkelijker voor mij om issues te geven, wat anderen kan helpen met hun code.  
@@ -21,7 +21,7 @@ Daarnaast ben ik met alle groepen van de OBA bij elkaar gaan zitten en heb ik bi
 Ik heb de afgelopen week 
 
 
-3. **Zelf ontwikkeling buiten school om**
+3. **Zelf ontwikkeling buiten school om**: Hier ben ik nog niet helemaal aan toe gekomen. 
 
 4. **Bekijken wat andere studenten doen**: Ik heb ondertussen wel kunnen zien wat andere mensen doen, maar dat komt vooral omdat er elke week een paar mensen presenteren. 
 Individueel kijk vaker bij de mensen die OBA als opdrachtgever hebben. Buiten de OBA groep heb ik alleen Tessa's werk bekeken. 

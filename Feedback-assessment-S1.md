@@ -14,6 +14,11 @@ Dit is de feedback:
 * ga ook eens bij andere studenten kijken wat ze aan het doen en maken zijn dan kan je daar van leren en het is gewoon leuk!:
 * de volgende keer een snapshot inleveren van portflow!
 
+1. **Meer feedback delen**
+In de laatste week van de sprint heb ik wel een paar keer feedback gegeven  binnen de squad. Dit waren meer opmerkingen onderling door even te kijken naar het werk van iemand anders. Af en toe geeft iemand een presentatie van hun eigen werk, waarop je feedback kan geven 
+Daarnaast ben ik met alle groepen van de OBA bij elkaar gaan zitten en heb bij elke groep het bekeken en daarop issues gegeven. Dit waren er best veel. Het is nu makkelijker voor mij om issues te geven. 
+
+
 Je neemt de feedback die je hebt gehad tijdens het assessment serieus en neemt deze mee
 In de laatste week van deze sprint, laat je zien hoe je de feedback hebt toegepast
 Tijdens het assessment hebben jullie verteld waar jullie beter in wilde worden, hoe is dat nu? Vertel dat

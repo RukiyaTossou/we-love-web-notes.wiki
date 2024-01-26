@@ -20,3 +20,5 @@ Dingen die ze altijd probeert toe te passen:
 * WIA kleurcontrast met figma-plugin 
 * Line-heigth 
 * Correcte semantiek
+***
+

@@ -1,5 +1,5 @@
 ## **Wat vond ik er van?**
-De animaties die ze liet zien waren er mooi en complex. Door deze we love web ben ik er achter gekomen dat je hele mooie en coole animaties kan maken met alleen CSS. Het werk dat ze doet lijkt mij leuk.
+De animaties die ze liet zien waren er mooi en complex. Door deze we love web ben ik er achter gekomen dat je hele mooie en coole animaties kan maken met alleen CSS. Het werk dat ze doet lijkt mij leuk, ik denk wel dat je een beetje ervaring moet hebben met kunst(tekenen schilderen).
 
 ***
 

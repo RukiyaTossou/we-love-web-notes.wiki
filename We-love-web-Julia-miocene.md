@@ -4,7 +4,7 @@ De animaties die ze liet zien waren er mooi en complex. Door deze we love web be
 ***
 
 
-* Ze is een pure css animater.
+* Ze is een pure css animater. Ze werkt ook met mensen uit andere landen. 
 * Haar werk ziet er supper mooi uit en echt cool uit . Ze doet dit al voor 6 jaar, ze gebruik alleen css en html
 * Ze begon heel er simpel, de voegde steeds meer animatie met bewegingen en de animatie word steeds realistischer en smoother. Op een gegeven moment lijkt het op een cartoon.
 

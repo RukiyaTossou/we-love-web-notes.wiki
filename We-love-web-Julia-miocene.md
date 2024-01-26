@@ -1,0 +1,20 @@
+## **Wat vond ik er van?**
+De animaties die ze liet zien waren er mooi en complex. Door deze we love web ben ik er achter gekomen dat je hele mooie en coole animaties kan maken met alleen CSS. Het werk dat ze doet lijkt mij leuk.
+
+
+Ze is een pure css animater.
+Haar werk ziet er supper mooi uit en echt cool uit . Ze doet dit al voor 6 jaar, ze gebruik alleen css en html
+Ze begon heel er simpel, de voegde steeds meer animatie met bewegingen en de animatie word steeds realistischer en smoother. Op een gegeven moment lijkt het op een cartoon.
+
+Ze ging beter kijken naar naar performance.
+Hoe kan ze het gebruiker voor allerdaagse werk
+
+Use nesting to create characters 
+Blend mode 
+Use of custom properties 
+why 
+Learn new things 
+No burn out if it's for fun. 
+Push technology forward
+
+Door deze we live web heb ik kunnen zien dat je met css zoveel meer kan. Vooral animatie

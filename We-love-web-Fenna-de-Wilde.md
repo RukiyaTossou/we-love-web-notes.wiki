@@ -11,6 +11,12 @@ dit zijn de notities die ik heb gemaakt.
 
 Dingen die ze altijd probeert toe te passen: 
 
-* Focus state :voor mense  die een keyboard gebruiken.  Focus vissable pseudo class. Consistentie is belangrijk 
-
+* Focus state :voor mense  die een keyboard gebruiken.  Focus vissable pseudo class. 
+* Consistentie is belangrijk 
 * ARIA :gebruiken. Aria lablel,  Voor de screen reader. Titels van de h1 veranderen anders denkt de screenreader dat je op de zelfde pagina bent.  Aria controls, aria live (gaat samen met the aria atomic) als er veranderingen zijn 
+
+* Carrousel: Moet een role region bevatten 
+* Models, zorgt voor logische tab volgorde 
+* WIA kleurcontrast met figma-plugin 
+* Line-heigth 
+* Correcte semantiek

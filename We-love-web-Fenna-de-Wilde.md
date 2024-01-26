@@ -21,4 +21,5 @@ Dingen die ze altijd probeert toe te passen:
 * Line-heigth 
 * Correcte semantiek
 ***
-
+## **Wat vond ik er van?**
+Ik vond deze we love web heel erg interessant vooral omdat er goed werd uitgelegd hoe je in het bedrijfsleven met de accessibility van een website om gaat.  Fenna ging er heel erg diep op in, het was allemaal heel erg uitgebreid. Er zijn een aantal termen die ik nog niet bergrijp, maar ik heb een aantal termen opgeschreven. Ik denk dat als ik verder op in de opleiding wat meer wil doen met accessibility dan kan ik deze we love web gebruiken. 
